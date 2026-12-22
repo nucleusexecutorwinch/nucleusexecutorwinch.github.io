@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://nucleusexecutorwinch.github.io/sitemap.xml
+Sitemap: https://nucleusexecutorwinch.github.io/api-futebol-gratis/sitemap.xml
